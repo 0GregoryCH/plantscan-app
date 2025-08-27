@@ -1,0 +1,320 @@
+:root {
+    --primary-color: #2e7d32;
+    --secondary-color: #7cb342;
+    --accent-color: #ffb300;
+    --light-bg: #f8f9fa;
+    --dark-text: #2c3e50;
+    --light-text: #ecf0f1;
+    --card-bg: #ffffff;
+    --attention-color: #ff7043;
+    --divider-color: #ddd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--light-bg);
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+.app-container {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 0;
+    background: var(--light-bg);
+    min-height: 100vh;
+    position: relative;
+    padding-bottom: 70px;
+}
+
+/* Pantalla de inicio */
+.min-vh-100 {
+    min-height: 100vh;
+}
+
+.app-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.app-subtitle {
+    font-size: 1.1rem;
+    color: var(--dark-text);
+    margin-bottom: 2rem;
+}
+
+.divider {
+    height: 1px;
+    background-color: var(--divider-color);
+    margin: 1.5rem 0;
+}
+
+.btn-start {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: all 0.3s;
+}
+
+.btn-start:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* Header */
+.app-header {
+    padding: 1rem;
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.app-header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.search-bar {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.search-bar i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px 15px 10px 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: white;
+}
+
+/* Secciones */
+.app-main {
+    padding: 1rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+/* Tarjetas de plantas */
+.plant-card {
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.plant-card.attention {
+    border-left: 4px solid var(--attention-color);
+}
+
+.plant-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.plant-card p {
+    color: #666;
+    margin-bottom: 0.5rem;
+}
+
+.badge {
+    background-color: #ffe0b2;
+    color: #e65100;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+}
+
+.plant-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+/* Botón agregar planta */
+.add-plant-btn {
+    display: block;
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Guía de plantas */
+.guide-item {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--divider-color);
+}
+
+.guide-item:last-child {
+    border-bottom: none;
+}
+
+.guide-item h3 {
+    font-size: 1.1rem;
+}
+
+.guide-item p {
+    color: #666;
+}
+
+.guide-item.show-all h3 {
+    color: var(--primary-color);
+}
+
+/* Navegación inferior */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 0.75rem;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #777;
+    font-size: 0.8rem;
+}
+
+.nav-item.active {
+    color: var(--primary-color);
+}
+
+.nav-item i {
+    font-size: 1.2rem;
+    margin-bottom: 0.25rem;
+}
+
+/* Formularios */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Detalle de planta */
+.back-btn {
+    color: white;
+    font-size: 1.2rem;
+    margin-right: 10px;
+}
+
+.plant-features {
+    list-style: none;
+    margin-bottom: 1rem;
+}
+
+.plant-features li {
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+}
+
+.plant-features li i {
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+.care-item {
+    margin-bottom: 1.5rem;
+}
+
+.care-item h3 {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+    color: var(--dark-text);
+}
+
+.care-item p {
+    color: #666;
+}
+
+.care-item.warning p {
+    color: var(--attention-color);
+}
+
+.add-to-my-plants {
+    margin-top: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 375px) {
+    .app-title {
+        font-size: 2rem;
+    }
+    
+    .plant-grid {
+        grid-template-columns: 1fr;
+    }
+}
